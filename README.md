@@ -45,8 +45,19 @@ cargo test
 1. Baca catatan di folder `catatan/`
 2. Jalankan kode contoh: `cargo run --bin 01_hello`
 3. Ubah-ubah kodenya, lihat apa yang terjadi (termasuk error-nya)
-4. Kerjakan latihan di folder `latihan/`
+4. Kerjakan latihan di folder `latihan/` (soal ada di `tests/latihan_0*.rs`)
 5. Cek jawaban di `latihan/solusi/` (setelah coba sendiri)
+
+## Latihan
+
+```bash
+# kerjakan soal di tests/latihan_01.rs lalu jalankan:
+cargo test --test latihan_01
+cargo test --test latihan_02
+cargo test --test latihan_03
+```
+
+Detail soal ada di `latihan/01-dasar.md`, `latihan/02-ownership-struct.md`, `latihan/03-collections-error.md`.
 
 ## Catatan
 
